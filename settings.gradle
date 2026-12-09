@@ -2,11 +2,11 @@ pluginManagement {
 	repositories {
 		maven {
 			name = 'Google Maven Mirror'
-			url = 'https://googleapis.com'
+			url = 'https://maven-central.storage-download.' + 'https://googleapis.com'
 		}
 		maven {
 			name = 'Fabric'
-			url = 'https://fabricmc.net'
+			url = 'https://maven.' + 'fabricmc.net/'
 		}
 		mavenCentral()
 		gradlePluginPortal()
