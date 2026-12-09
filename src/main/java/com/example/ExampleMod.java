@@ -198,7 +198,7 @@ public class ExampleMod implements ModInitializer {
             }
         }
     }
-
+    }
     private boolean launchPearlCannon(ServerPlayerEntity player, ServerWorld world, ItemStack stack, Hand hand) {
         MinecraftServer server = world.getServer();
         Map<UUID, EnderPearlEntity> uniquePlayerPearls = getUniquePlayerWaterPearls(server);
