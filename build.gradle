@@ -11,6 +11,8 @@ base {
 }
 
 repositories {
+	maven { url "https://storage-download.googleapis." + "com/maven2/" }
+	mavenCentral()
 }
 
 dependencies {
