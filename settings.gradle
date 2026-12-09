@@ -1,13 +1,16 @@
 pluginManagement {
 	repositories {
 		maven {
+			name = 'Google Maven Mirror'
+			url = 'https://googleapis.com'
+		}
+		maven {
 			name = 'Fabric'
-			url = 'https://maven.fabricmc.net/'
+			url = 'https://fabricmc.net'
 		}
 		mavenCentral()
 		gradlePluginPortal()
 	}
 }
 
-// Should match your modid
-rootProject.name = 'modid'
+rootProject.name = 'automatic-pearl-cannon'
