@@ -2,7 +2,7 @@ pluginManagement {
 	repositories {
 		maven {
 			name = 'Google Maven Mirror'
-			url = 'maven-central.storage-download.' + 'https://googleapis.com'
+			url = 'maven-central.storage-download.' + 'googleapis.com'
 		}
 		maven {
 			name = 'Fabric'
